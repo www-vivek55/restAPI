@@ -1,0 +1,22 @@
+{
+    "name": "lifecell/module-dxwrapper",
+    "description": "Dx wrapper for rest api",
+    "type": "magento2-module",
+    "license": "GPL-3.0",
+    "authors": [
+        {
+            "name": "lifecell",
+            "email": "info@lifecell.in"
+        }
+    ],
+    "minimum-stability": "dev",
+    "require": {},
+    "autoload": {
+        "files": [
+            "registration.php"
+        ],
+        "psr-4": {
+            "Lifecell\\DXWrapper\\": ""
+        }
+    }
+}
